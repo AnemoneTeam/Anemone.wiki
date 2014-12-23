@@ -1,0 +1,3 @@
+# What is Anemone?
+
+Anemone is an open source theme engine for iOS 5 to iOS 8! It intends to be fast by optimizing code for each major iOS version to ensure code duplication is at a minimum. We also enforce code quality standards to make sure that it's easy to compile and contribute to Anemone. In addition, Anemone has APIs to allow theming aspects of iOS that normally aren't theme-able but are a central part of the iOS experience, such as the dock, calendar labels, badges, car files, artwork images, clock hands, and home screen labels.
