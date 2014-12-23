@@ -14,7 +14,7 @@ SpringBoard loads badges from SBBadgeBG(@2x/@3x).png. Simply add this image to y
 
 ### iOS 7 & 8
 
-To your Info.plist, add the key "BadgeSettings". You may then use the standard Label Settings keys to theme the badge labels.
+To your Info.plist, add the key "BadgeSettings". You may then use the standard [Label Settings Keys](https://github.com/AnemoneTeam/Anemone/wiki/Label-Settings-Keys) to theme the badge labels.
 
 ### iOS 5 & 6
 
