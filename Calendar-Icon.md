@@ -1,6 +1,6 @@
 ## Icon Background
 
-The Calendar icon background may be themed by either targeting the original icon with the standard "Bundles/<icon name here>.png" or you may use IconBundles to theme the Calendar icon background.
+The Calendar icon background may be themed by either targeting the original icon with the standard "Bundles/&lt;icon name here%gt;.png" or you may use IconBundles to theme the Calendar icon background.
 
 ## Icon Labels
 
