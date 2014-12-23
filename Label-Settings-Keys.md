@@ -21,6 +21,7 @@ This number (can be an integer or a real) tells Anemone how many points the text
 A CSS-compatible color string that describes the color that should be used. Also can specify the opacity of the label.
 
 Examples:
+
     1. black
     2. #ffffff
     3. rgb(255,0,0,0)
