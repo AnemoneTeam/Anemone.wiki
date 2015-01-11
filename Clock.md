@@ -17,7 +17,7 @@ Anemone supports theming the clock hands. As the clock hands images are resized 
 ### Second Hand
 The second hand is loaded from "ClockIconSecondHand.png" in SpringBoard's bundle.
 
-### Minute
+### Minute Hand
 The minute hand is loaded from "ClockIconMinuteHand.png" in SpringBoard's bundle.
 
 ### Hour Hand
