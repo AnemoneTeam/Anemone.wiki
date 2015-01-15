@@ -2,7 +2,7 @@ Anemone fonts are bundles located at /Library/CustomFonts. They contain all vari
 
 The Anemone Font Pack contains popular open source fonts. Anemone also supports all fonts included with iOS and fonts downloadable from Apple, listed [here](http://support.apple.com/en-us/HT202771).
 
-BytaFont 2 fonts are supported but deprecated due to their modified nature to support BytaFont's outdated way of theming fonts. All variants of a font will be modified with no ability to . Due to sandbox restrictions, /var/mobile/Library/MyFonts2 is moved to /Library/CustomFonts/BytaFont2 and symlinked by Anemone.
+BytaFont 2 fonts are supported but deprecated due to their modified nature to support BytaFont's outdated way of theming fonts. All variants of a font will be modified with no ability to control weight or italic variants. Due to sandbox restrictions, /var/mobile/Library/MyFonts2 is moved to /Library/CustomFonts/BytaFont2 and symlinked by Anemone.
 
 Anemone requires font names to match a specific PostScript name, like Roboto-Regular. The family name, like Roboto, isn't supported. On a mac you can find the name in Font Book with View > Show Font Info.
 
