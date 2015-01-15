@@ -21,10 +21,10 @@ This string allows you to override a specific font by its PostScript name. Examp
 This string allows you to override the default system font returned when apps use `[UIFont systemFontOfSize:]`.
 
 ### Font-BoldSystemFont
-This string allows you to override the default system font returned when apps use `[UIFont systemFontOfSize:]`. If this isn't set, it'll be inferred from Font-SystemFont.
+This string allows you to override the default system font returned when apps use `[UIFont boldSystemFontOfSize:]`. If this isn't set, it'll be inferred from Font-SystemFont.
 
 ### Font-ItalicSystemFont
-This string allows you to override the default system font returned when apps use `[UIFont systemFontOfSize:]`. If this isn't set, it'll be inferred from Font-SystemFont.
+This string allows you to override the default system font returned when apps use `[UIFont italicSystemFontOfSize:]`. If this isn't set, it'll be inferred from Font-SystemFont.
 
 ### Font-[Headline, Subheadline, Body, Footnote, Caption1, Caption2]
 These strings allow you to override iOS 7 Dynamic Type fonts. Note the headline is different from the navigation bar. Not all apps use these, but on iOS 8 the body font is used for table cells. See [Text Programming Guide for iOS](https://developer.apple.com/library/ios/documentation/StringsTextFonts/Conceptual/TextAndWebiPhoneOS/CustomTextProcessing/CustomTextProcessing.html#//apple_ref/doc/uid/TP40009542-CH4-SW65).
