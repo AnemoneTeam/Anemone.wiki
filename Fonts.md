@@ -1,4 +1,4 @@
-Anemone fonts are bundles located at /Library/CustomFonts. They contain all variants of the font as TTF or OTF files as well as an Info.plist. You can set your own font in the Anemone app, or themes can pick defaults.
+Anemone fonts are bundles located at /Library/CustomFonts. They contain all variants of the font as TTF or OTF files as well as an Info.plist. You can set your own font in the Anemone app, or themes can pick defaults. Fonts do not need to be modified to work.
 
 The Anemone Font Pack contains popular open source fonts. Anemone also supports all fonts included with iOS and fonts downloadable from Apple, listed [here](http://support.apple.com/en-us/HT202771).
 
