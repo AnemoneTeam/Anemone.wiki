@@ -43,6 +43,7 @@ Note: More specific class definitions override less-specific class definitions, 
 | Global                            | An alias for UIView                                  |
 | UITableView                       | Table Views (E.g. Settings Panels)                   |
 | UISwitch                          | Toggle Switches                                      |
+| UISwitchThumb                     | An alias for the thumb of toggle switches.           |
 | UISegmentedControl                | The frame of segmented buttons                       |
 | UISegment                         | Segmented Buttons                                    |
 | UINavigationBar                   | Navigation Bars                                      |
