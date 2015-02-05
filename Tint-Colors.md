@@ -50,3 +50,8 @@ Note: More specific class definitions override less-specific class definitions, 
 | UIToolbar                         | Toolbars                                             |
 | _UINavigationBarBackIndicatorView | Back buttons on Navigation Bars                      |
 | UISlider                          | Sliders                                              |
+
+# Example
+
+An example plist for changing the tint colors is available here:
+https://ghostbin.com/paste/7vh2s
