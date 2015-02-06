@@ -37,6 +37,8 @@ A dictionary with the values as CSS-compatible color strings to specify the colo
 
 Note: More specific class definitions override less-specific class definitions, regardless of theme ordering.
 
+**Important Note regarding UIImageView's and UIImageView subclasses: to avoid tinting issues, tinting UIImageView subclasses directly has been disabled while we investigate a bug with it. For now, please tint the UIImageView's superview and the UIImageView should inherit the tint correctly.**
+
 | Class                             | Description                                          |
 |:--------------------------------- |:-----------------------------------------------------|
 | UIView                            | Tint /everything/. May be easily overridden though.  | 
@@ -48,7 +50,6 @@ Note: More specific class definitions override less-specific class definitions, 
 | UISegment                         | Segmented Buttons                                    |
 | UINavigationBar                   | Navigation Bars                                      |
 | UIToolbar                         | Toolbars                                             |
-| _UINavigationBarBackIndicatorView | Back buttons on Navigation Bars                      |
 | UISlider                          | Sliders                                              |
 
 # Example
