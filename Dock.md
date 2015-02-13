@@ -16,6 +16,10 @@ This boolean controls whether the dock shows icon reflections underneath it. If 
 
 Requires DockReflections to be enabled. This boolean controls whether a gaussian blur effect is applied to the dock's reflections. (Default: false)
 
+### DockReflectionOffset
+
+This float adjusts the vertical position of the reflections. Can be combined with SBDockReflectionHeight.png to adjust the reflection's size and position.
+
 ### DockBounceIconOnLaunch
 
 This boolean controls whether the dock icons bounce when they're tapped and before the app starts loading. (Default: false)
