@@ -35,8 +35,7 @@ Here's an example plist that fits with Amury by [@iAmury](https://twitter.com/iA
 			<integer>#242424</integer>
 			<key>TextYOffset</key>
 			<real>6.0</real>
-	</dict>
-	<dict>
+		</dict>
 		<key>CalendarIconDaySettings</key>
 		<dict>
 			<key>FontSize</key>
