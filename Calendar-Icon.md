@@ -26,13 +26,13 @@ Here's an example plist that fits with Amury by [@iAmury](https://twitter.com/iA
 			<key>ShadowBlurRadius</key>
 			<integer>2</integer>
 			<key>ShadowColor</key>
-			<integer>#cecece</integer>
+			<string>#cecece</string>
 			<key>ShadowXOffset</key>
 			<real>0.0</real>
 			<key>ShadowYOffset</key>
 			<real>1.0</real>
 			<key>TextColor</key>
-			<integer>#242424</integer>
+			<string>#242424</string>
 			<key>TextYOffset</key>
 			<real>6.0</real>
 		</dict>
@@ -43,13 +43,13 @@ Here's an example plist that fits with Amury by [@iAmury](https://twitter.com/iA
 			<key>ShadowBlurRadius</key>
 			<integer>2</integer>
 			<key>ShadowColor</key>
-			<integer>#a72424</integer>
+			<string>#a72424</string>
 			<key>ShadowXOffset</key>
 			<real>0.0</real>
 			<key>ShadowYOffset</key>
 			<real>1.0</real>
 			<key>TextColor</key>
-			<integer>#ffffff</integer>
+			<string>#ffffff</string>
 		</dict>
 	</dict>
 	</plist>
