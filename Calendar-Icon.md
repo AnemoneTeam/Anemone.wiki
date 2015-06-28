@@ -51,6 +51,7 @@ Here's an example plist that fits with Amury by [@iAmury](https://twitter.com/iA
 			<real>1.0</real>
 			<key>TextColor</key>
 			<integer>#ffffff</integer>
+		</dict>
 	</dict>
 	</plist>
 
