@@ -24,7 +24,7 @@ The following is an example Info.plist from the "Modern Badges" theme by [coolst
 	<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 	<plist version="1.0">
 	<dict>
-	  <key>ThemeLib-BadgeSettings</key>
+	  <key>BadgeSettings</key>
 	  <dict>
 		  <key>FontName</key>
 		  <string>Helvetica Bold</string>
