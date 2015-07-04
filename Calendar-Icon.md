@@ -27,13 +27,13 @@ Here's an example plist that fits with Amury by [@iAmury](https://twitter.com/iA
 			<integer>2</integer>
 			<key>ShadowColor</key>
 			<string>#cecece</string>
-			<key>ShadowXOffset</key>
+			<key>ShadowXoffset</key>
 			<real>0.0</real>
-			<key>ShadowYOffset</key>
+			<key>ShadowYoffset</key>
 			<real>1.0</real>
 			<key>TextColor</key>
 			<string>#242424</string>
-			<key>TextYOffset</key>
+			<key>TextYoffset</key>
 			<real>6.0</real>
 		</dict>
 		<key>CalendarIconDaySettings</key>
@@ -44,9 +44,9 @@ Here's an example plist that fits with Amury by [@iAmury](https://twitter.com/iA
 			<integer>2</integer>
 			<key>ShadowColor</key>
 			<string>#a72424</string>
-			<key>ShadowXOffset</key>
+			<key>ShadowXoffset</key>
 			<real>0.0</real>
-			<key>ShadowYOffset</key>
+			<key>ShadowYoffset</key>
 			<real>1.0</real>
 			<key>TextColor</key>
 			<string>#ffffff</string>
