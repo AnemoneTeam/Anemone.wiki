@@ -14,7 +14,7 @@ To customize the Day Label, you may use the "CalendarIconDaySettings" key (as a 
 
 ###Example Plist
 Here's an example plist that fits with Amury by [@iAmury](https://twitter.com/iAmury)
-
+```xml
 	<?xml version="1.0" encoding="UTF-8"?>
 	<!DOCTYPE plist PUBLIC "-//Apple/DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 	<plist version="1.0">
@@ -53,7 +53,7 @@ Here's an example plist that fits with Amury by [@iAmury](https://twitter.com/iA
 		</dict>
 	</dict>
 	</plist>
-
+```
 ## iOS 5 & 6
 
 To be done.
