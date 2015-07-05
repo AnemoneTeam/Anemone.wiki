@@ -55,4 +55,75 @@ Note: More specific class definitions override less-specific class definitions, 
 # Example
 
 An example plist for changing the tint colors is available here:
-https://ghostbin.com/paste/7vh2s
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist SYSTEM "file://localhost/System/Library/DTDs/PropertyList.dtd">
+<plist version="1.0">
+<dict>
+	<key>TintFilter</key>
+	<dict>
+		<key>policy</key>
+		<string>blacklist</string>
+		<key>BundleIdentifiers</key>
+		<array />
+	</dict>
+	<key>TintColors</key>
+	<dict>
+		<key>UIToolbar</key>
+		<string>red</string>
+		<key>UINavigationBar</key>
+		<string>blue</string>
+		<key>UISwitch</key>
+		<string>purple</string>
+	</dict>
+</dict>
+</plist>
+```
+
+Another example which also uses Override Colors is available here:
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ColorFilter</key>
+	<dict>
+		<key>BundleIdentifiers</key>
+		<array>
+			<string>com.apple.Preferences</string>
+		</array>
+		<key>policy</key>
+		<string>whitelist</string>
+	</dict>
+	<key>OverrideColors</key>
+	<dict>
+		<key>BarBackgroundColor</key>
+		<string>black</string>
+		<key>TableCellBackground</key>
+		<string>#424242</string>
+		<key>TableCellSelectionBackground</key>
+		<string>#757575</string>
+		<key>TableBackground</key>
+		<string>#212121</string>
+		<key>DarkTextColor</key>
+		<string>#FAFAFA</string>
+		<key>BlackColor</key>
+		<string>white</string>
+	</dict>
+	<key>TintColors</key>
+	<dict>
+		<key>Global</key>
+		<string>#00E5FF</string>
+	</dict>
+	<key>TintFilter</key>
+	<dict>
+		<key>BundleIdentifiers</key>
+		<array>
+			<string>com.apple.Preferences</string>
+		</array>
+		<key>policy</key>
+		<string>whitelist</string>
+	</dict>
+</dict>
+</plist>
+```
