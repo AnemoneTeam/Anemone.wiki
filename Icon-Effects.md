@@ -4,12 +4,24 @@ Anemone supports placing overlays and shadows on icons. This is all handled via 
 
 # Overlays
 
-Overlays are created by placing an image called iPhoneOverlay.png on iPhone & iPod touch or iPadOverlay.png on iPad. You may support 2x and 3x devices by putting @2x or @3x before the extension.
+Anemone applies overlays on top of icons in SpringBoard.
 
-Overlays are rendered on top of icons on SpringBoard.
+File names and sizes:
+
+iPhone (non-retina) (62x62): iPhoneOverlay.png
+iPhone (retina) (124x124): iPhoneOverlay@2x.png
+iPhone 6+ (186x186): iPhoneOverlay@3x.png
+iPad (non-retina) (78x78): iPadOverlay.png
+iPad (retina) (156x156): iPadOverlay@2x.png
 
 # Underlays/Shadows
 
-Shadows are created by placing an image called iPhoneShadow.png on iPhone & iPod touch or iPadShadow.png on iPad. You may support 2x and 3x devices by putting @2x or @3x before the extension.
+Anemone applies shadows underneath icons in SpringBoard.
 
-Shadows are rendered underneath icons on SpringBoard.
+File names and sizes:
+
+iPhone (non-retina) (62x62): iPhoneShadow.png
+iPhone (retina) (124x124): iPhoneShadow@2x.png
+iPhone 6+ (186x186): iPhoneShadow@3x.png
+iPad (non-retina) (78x78): iPadShadow.png
+iPad (retina) (156x156): iPadShadow@2x.png
