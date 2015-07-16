@@ -1,5 +1,7 @@
 Anemone supports placing overlays and shadows on icons. This is all handled via AnemoneIconEffects. All images are placed in an AnemoneEffects/ folder in your theme.
 
+**Overlays and Shadows should be the same size as icons on SpringBoard. Iconomatic overlays work fine but shadows' size must be adjusted.**
+
 # Overlays
 
 Overlays are created by placing an image called iPhoneOverlay.png on iPhone & iPod touch or iPadOverlay.png on iPad. You may support 2x and 3x devices by putting @2x or @3x before the extension.
