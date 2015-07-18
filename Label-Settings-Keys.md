@@ -27,6 +27,10 @@ Examples:
     3. rgb(255,0,0,0)
     4. rgba(255, 255, 0, 0.5)
 
+### TextCase
+
+A string, if set to "uppercase" or "lowercase" (without quotes, of course) converts the string to uppercase or lowercase respectively.
+
 ### ShadowColor
 
 Like TextColor, except specifies the color of the text shadow.
