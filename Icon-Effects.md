@@ -8,11 +8,11 @@ Anemone applies overlays on top of icons in SpringBoard.
 
 File names and sizes:
 
-iPhone (non-retina) (60x60): iPhoneOverlay.png
+iPhone (non-retina) (62x62): iPhoneOverlay.png
 
-iPhone (retina) (120x120): iPhoneOverlay@2x.png
+iPhone (retina) (124x124): iPhoneOverlay@2x.png
 
-iPhone 6+ (180x180): iPhoneOverlay@3x.png
+iPhone 6+ (186x186): iPhoneOverlay@3x.png
 
 iPad (non-retina) (76x76): iPadOverlay.png
 
@@ -24,11 +24,11 @@ Anemone applies shadows underneath icons in SpringBoard.
 
 File names and sizes:
 
-iPhone (non-retina) (at least 60x60): iPhoneShadow.png
+iPhone (non-retina) (at least 62x62): iPhoneShadow.png
 
-iPhone (retina) (at least 120x120): iPhoneShadow@2x.png
+iPhone (retina) (at least 124x124): iPhoneShadow@2x.png
 
-iPhone 6+ (at least 180x180): iPhoneShadow@3x.png
+iPhone 6+ (at least 186x186): iPhoneShadow@3x.png
 
 iPad (non-retina) (at least 76x76): iPadShadow.png
 
