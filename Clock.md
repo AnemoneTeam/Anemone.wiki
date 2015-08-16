@@ -6,11 +6,14 @@ An (ugly) example theme is available. Just look for "Custom Clock Example" on [h
 
 # Documentation
 
-## Background
+## Non-Live Mode
+Non-Live mode is when the clock icon is inside a folder, in Spotlight, Siri, Anemone's preview, etc. This non-live mode may be themed by using the Bundles/ method on the icon itself or with IconBundles.
 
-The clock icon background may be themed either with Anemone's car support or by using Anemone's IconBundles support.
+## Background (Live Mode)
 
-## Clock Hands & Dots
+The clock icon background may be themed either with Anemone's car support.
+
+## Clock Hands & Dots (Live Mode)
 
 Anemone supports theming the clock hands. As the clock hands images are resized by iOS to fit the original hand size, if you wish to reduce the hand size, we suggest keeping the original PNG the same size and using transparency around your smaller hand.
 
