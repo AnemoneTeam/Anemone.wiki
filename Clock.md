@@ -11,7 +11,7 @@ Non-Live mode is when the clock icon is inside a folder, in Spotlight, Siri, Ane
 
 ## Background (Live Mode)
 
-The clock icon background may be themed either with Anemone's car support.
+The clock icon background may be themed with Anemone's car support.
 
 ## Clock Hands & Dots (Live Mode)
 
