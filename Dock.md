@@ -26,6 +26,10 @@ This boolean controls whether the dock icons bounce when they're tapped and befo
 
 Note: Some people may find this effect cool while others might think it's rather annoying.
 
+## Running Indicators
+
+Anemone supports showing running indicators in the dock. Simply place an image named SBDockRunningIndicator.png in the com.apple.springboard bundle.
+
 ## Modern Mode
 
 Modern Mode works by applying a mask on the stock iOS 7 & 8 dock, and optionally allows applying an image on top of the dock's background. All file names are in SpringBoard's bundle.
