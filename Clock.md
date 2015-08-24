@@ -2,7 +2,7 @@ As most people know, iOS 7 and higher have a new "live" clock icon. As a result,
 
 # Example
 
-An (ugly) example theme is available. Just look for "Custom Clock Example" on [https://coolstar.org/publicrepo](https://coolstar.org/publicrepo)
+An (ugly) example theme is available. Just look for "Custom Clock" on [https://coolstar.org/publicrepo](https://coolstar.org/publicrepo)
 
 # Documentation
 
