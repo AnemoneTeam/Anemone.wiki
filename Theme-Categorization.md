@@ -10,7 +10,7 @@ Anemone can categorize themes by the package they come from or the category of t
 
 Anemone categorizes by package using a 3 step method.
 
-1. Checks the Info.plist of each theme for "PackageName". If this is found, the theme is immediately categorized under that name and no further checks are done. (Note: coming in next nightly)
+1. Checks the Info.plist of each theme for "PackageName". If this is found, the theme is immediately categorized under that name and no further checks are done.
 2. Check dpkg for the package that the theme was installed from using dpkg/iMods/Cydia. If this is found, the package ID is noted and the name is pulled from the package.
 3. Unable to categorize - mark as Miscellaneous
 
