@@ -17,6 +17,7 @@ Anemone categorizes by package using a 3 step method.
 ### Categorization by Categories
 
 In this mode, Anemone will use a 2 step method to categorize themes.
+
 1. Checks the Info.plist of each theme for "ThemeType". If this is found, the theme is immediately categorized under that category and no further checks are done.
 2. Unable to categorize - mark as Miscellaneous
 
