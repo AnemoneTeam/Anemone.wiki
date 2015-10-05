@@ -19,6 +19,8 @@ The following is a re-make of ClassicLabels for iOS 7.1+ by [coolstar](https://t
 		  <real>2.0</real>
 		  <key>ShadowBlurRadius</key>
 		  <real>2.0</real>
+		  <key>ShadowColor</key>
+		  <string>black</string>
 	  </dict>
 	</dict>
 	</plist>
