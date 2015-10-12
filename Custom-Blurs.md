@@ -105,7 +105,7 @@ An example night mode theme for the photos app is available below. It uses Custo
 		<key>policy</key>
 		<string>whitelist</string>
 	</dict>
-        <key>BlurFilter</key>
+    <key>BlurFilter</key>
 	<dict>
 		<key>BundleIdentifiers</key>
 		<array>
