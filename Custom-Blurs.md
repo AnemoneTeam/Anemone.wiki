@@ -105,6 +105,20 @@ An example night mode theme for the photos app is available below. It uses Custo
 		<key>policy</key>
 		<string>whitelist</string>
 	</dict>
+        <key>BlurFilter</key>
+	<dict>
+		<key>BundleIdentifiers</key>
+		<array>
+			<string>com.apple.mobileslideshow</string>
+		</array>
+		<key>policy</key>
+		<string>whitelist</string>
+	</dict>
+	<key>BlurSettings</key>
+	<dict>
+		<key>PUPhotosSectionHeaderView</key>
+		<string>2080</string>
+	</dict>
 </dict>
 </plist>
 ```
