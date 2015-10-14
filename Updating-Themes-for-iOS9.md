@@ -21,4 +21,4 @@ The new folder must contain all these icons (picture below), they are the same a
 * Battery (BatteryUsage@2x.png, BatteryUsage@3x.png)
 * Wallet (Wallet@2x.png, Wallet@3x.png)
 
-![](http://i.imgur.com/EoCmfGG.png)
+![](http://i.imgur.com/EoCmfGG.png) [full size image](http://i.imgur.com/EoCmfGG.png)
