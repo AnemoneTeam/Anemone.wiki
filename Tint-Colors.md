@@ -49,6 +49,9 @@ Note: More specific class definitions override less-specific class definitions, 
 | UINavigationBar                   | Navigation Bars                                      |
 | UIToolbar                         | Toolbars                                             |
 | UISlider                          | Sliders                                              |
+| UIStatusBar                       | Status Bars                                          |
+| UIButton                          | Buttons                                              |
+| UITextField                       | Text Fields                                          |
 
 # Example
 
