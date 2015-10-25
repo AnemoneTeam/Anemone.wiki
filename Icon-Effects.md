@@ -24,15 +24,15 @@ Anemone applies underlays underneath icons **outside of** SpringBoard.
 
 File names and sizes:
 
-iPhone (non-retina) (at least 60x60): iPhoneUnderlay.png
+iPhone (non-retina) (60x60): iPhoneUnderlay.png
 
-iPhone (retina) (at least 120x120): iPhoneUnderlay@2x.png
+iPhone (retina) (120x120): iPhoneUnderlay@2x.png
 
-iPhone 6+ (at least 180x180): iPhoneUnderlay@3x.png
+iPhone 6+ (180x180): iPhoneUnderlay@3x.png
 
-iPad (non-retina) (at least 76x76): iPadUnderlay.png
+iPad (non-retina) (76x76): iPadUnderlay.png
 
-iPad (retina) (at least 152x152): iPadUnderlay@2x.png
+iPad (retina) (152x152): iPadUnderlay@2x.png
 # Shadows
 
 Anemone applies shadows underneath icons **in** SpringBoard.
