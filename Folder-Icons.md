@@ -1,3 +1,15 @@
+## Folder Icon Masks
+
+**Anemone 1.2 and higher**
+
+If you are using a custom folder icon, you can use the AppIconMask in the MobileIcons framework. This will apply to both app icons and custom folder icons.
+
+If you are using default iOS blurred folder icons, you must specify a corner radius in the "FolderIconMaskRadius" key in Info.plist.
+
+**Anemone 1.1 and lower**
+
+You can use the AppIconMask in the MobileIcons framework. This will apply to both app icons and folder icons.
+
 ## Global folder icons background
 
 Anemone can customize folder icons. Simply place the following images in the com.apple.springboard bundle:
