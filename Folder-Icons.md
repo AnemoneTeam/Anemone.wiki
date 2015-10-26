@@ -6,7 +6,9 @@ If you are using a custom folder icon, you can use the AppIconMask in the Mobile
 
 If you are using default iOS blurred folder icons, you must specify a corner radius in the "FolderIconMaskRadius" key in Info.plist.
 
-**Anemone 1.1 and lower**
+If you wish to use the older implementation you may use the FolderLegacyMask boolean key set to true in Info.plist.
+
+**Anemone 1.1 and lower or Anemone 1.2 with FolderLegacyMask**
 
 You can use the AppIconMask in the MobileIcons framework. This will apply to both app icons and folder icons.
 
