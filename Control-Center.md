@@ -42,4 +42,4 @@ AirDrop - _____ - _____
 
 AirPlay - _____ - _____
 
-Sliders - ControlCenterSliderThumb@2x.png/ControlCenterSliderThumb@3x.png - /Bundles/com.apple.SpringBoardUIFramework
+Sliders - ControlCenterSliderThumb@2x.png / ControlCenterSliderThumb@3x.png - /Bundles/com.apple.SpringBoardUIFramework
