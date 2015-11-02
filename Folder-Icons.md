@@ -8,6 +8,8 @@ If you are using default iOS blurred folder icons, you must specify a corner rad
 
 If you wish to use the older implementation you may use the FolderLegacyMask boolean key set to true in Info.plist.
 
+**Note: FolderLegacyMask could reduce performance if many folders are on a home screen page at once.**
+
 **Anemone 1.1 and lower or Anemone 1.2+ with FolderLegacyMask**
 
 You can use the AppIconMask in the MobileIcons framework. This will apply to both app icons and folder icons.
