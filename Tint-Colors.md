@@ -2,6 +2,8 @@ Anemone allows changing the tint color of the UI. On iOS 7 and higher, a lot of 
 
 Tint Color settings, just like images, stack up as themes are enabled so you can feel free to include multiple sub-themes that have different tint color settings and they'll add up.
 
+JunesiPhone has made an online tool to help themers use this feature. [Link](http://junesiphone.com/anemone/)
+
 # Tint Filter Settings
 
 Key: "TintFilter"  
