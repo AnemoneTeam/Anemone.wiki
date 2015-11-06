@@ -64,17 +64,7 @@ The dock overlay is an image that's applied on top of the dock background. Anemo
 
 ## Classic Mode
 
-Classic Mode works by replacing the dock background entirely with an image. All file names are in SpringBoard's bundle. Anemone checks the following file names based on device:
-
-* iPod touch 5 & iPhone 4 to 5S: SBDockBG@2x.png
-* iPhone 6: SBDockBG-667h@2x.png
-* iPhone 6 upscaled to iPhone 6+: SBDockBG-736h@2x.png
-* iPhone 6+: SBDockBG-736h@3x.png
-
-* iPad 2 & iPad mini (1st gen) Portrait: SBDockBG-Portrait~ipad.png
-* iPad 2 & iPad mini (1st gen) Landscape: SBDockBG-Landscape~ipad.png
-* iPad 3 & higher Portrait: SBDockBG-Portrait@2x~ipad.png
-* iPad 3 & higher Landscape: SBDockBG-Landscape@2x~ipad.png
+Classic Mode is deprecated. Although it is still present due to maintain compatibility with older themes, we don't recommend using it. New and updated themes should use Modern Mode. Docks achievable via Classic Mode can be converted to Modern Mode with a blank mask and with the image used as an overlay.
 
 # iOS 5 & 6
 
