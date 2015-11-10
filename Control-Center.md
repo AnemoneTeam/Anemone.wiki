@@ -4,31 +4,31 @@
 Assume that @2x needs to be changed to @3x for iPhone 6+ and iPhone 6s Plus
 
 ## Toggles
-Airplane Mode - _____ - _____
+Airplane Mode - ___ControlCenterGlyphAirplane@2x.png__ - com.apple.springboard_____
 
-Wifi - _____ - _____
+Wifi - ___ControlCenterGlyphWifi@2x.png__ - com.apple.springboard_____
 
-Bluetooth - _____ - _____
+Bluetooth - ___ControlCenterGlyphBluetooth@2x.png__ - com.apple.springboard_____
 
-Do Not Disturb - _____ - _____
+Do Not Disturb - ___ControlCenterGlyphMoon@2x.png__ - com.apple.springboard_____
 
-Rotation Lock - _____ - _____
+Rotation Lock - ___ControlCenterGlyphOrientationLocked@2x.png__ - com.apple.springboard_____
 
-Flashlight - _____ - _____
+Flashlight - ____ControlCenterGlyphFlashlight@2x.png_ - com.apple.springboard_____
 
 ## App Shortcuts
-Clock - _____ - _____
+Clock - ____ControlCenterGlyphClock@2x.png_ - com.apple.springboard_____
 
-Calculator - _____ - _____
+Calculator - ___ControlCenterGlyphCalculator@2x.png__ - com.apple.springboard_____
 
-Camera - _____ - _____
+Camera - ___ControlCenterGlyphCamera@2x.png__ - com.apple.springboard_____
 
 ## Music Controls
-Previous - _____ - _____
+Previous - SystemMediaControl-Rewind@2x.png_____ - com.apple.MediaPlayerUI_____
 
-Play - _____ - _____
+Play - SystemMediaControl-Play@2x.png_____ - com.apple.MediaPlayerUI_____
 
-Next - _____ - _____
+Next - SystemMediaControl-Forward@2x.png_____ - com.apple.MediaPlayerUI_____
 
 ## Other
 Brightness Up - _____ - _____
