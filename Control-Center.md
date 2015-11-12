@@ -4,31 +4,31 @@
 Assume that @2x needs to be changed to @3x for iPhone 6+ and iPhone 6s Plus
 
 ## Toggles
-Airplane Mode - ___ControlCenterGlyphAirplane@2x.png__ - /Bundles/com.apple.springboard_____
+Airplane Mode - ControlCenterGlyphAirplane@2x.png - /Bundles/com.apple.springboard
 
-Wifi - ___ControlCenterGlyphWifi@2x.png__ - /Bundles/com.apple.springboard_____
+Wifi - ControlCenterGlyphWifi@2x.png - /Bundles/com.apple.springboard
 
-Bluetooth - ___ControlCenterGlyphBluetooth@2x.png__ - /Bundles/com.apple.springboard_____
+Bluetooth - ControlCenterGlyphBluetooth@2x.png - /Bundles/com.apple.springboard
 
-Do Not Disturb - ___ControlCenterGlyphMoon@2x.png__ - /Bundles/com.apple.springboard_____
+Do Not Disturb - ControlCenterGlyphMoon@2x.png - /Bundles/com.apple.springboard
 
-Rotation Lock - ___ControlCenterGlyphOrientationLocked@2x.png__ - /Bundles/com.apple.springboard_____
+Rotation Lock - ControlCenterGlyphOrientationLocked@2x.png - /Bundles/com.apple.springboard
 
-Flashlight - ____ControlCenterGlyphFlashlight@2x.png_ - /Bundles/com.apple.springboard_____
+Flashlight - ControlCenterGlyphFlashlight@2x.png - /Bundles/com.apple.springboard
 
 ## App Shortcuts
-Clock - ____ControlCenterGlyphClock@2x.png_ - /Bundles/com.apple.springboard_____
+Clock - ControlCenterGlyphClock@2x.png - /Bundles/com.apple.springboard
 
-Calculator - ___ControlCenterGlyphCalculator@2x.png__ - /Bundles/com.apple.springboard_____
+Calculator - ControlCenterGlyphCalculator@2x.png - /Bundles/com.apple.springboard
 
-Camera - ___ControlCenterGlyphCamera@2x.png__ - /Bundles/com.apple.springboard_____
+Camera - ControlCenterGlyphCamera@2x.png - /Bundles/com.apple.springboard
 
 ## Music Controls
-Previous - SystemMediaControl-Rewind@2x.png_____ - /Bundles/com.apple.MediaPlayerUI_____
+Previous - SystemMediaControl-Rewind@2x.png - /Bundles/com.apple.MediaPlayerUI
 
-Play - SystemMediaControl-Play@2x.png_____ - /Bundles/com.apple.MediaPlayerUI_____
+Play - SystemMediaControl-Play@2x.png - /Bundles/com.apple.MediaPlayerUI
 
-Next - SystemMediaControl-Forward@2x.png_____ - /Bundles/com.apple.MediaPlayerUI_____
+Next - SystemMediaControl-Forward@2x.png - /Bundles/com.apple.MediaPlayerUI
 
 ## Other
 Brightness Up - _____ - _____
