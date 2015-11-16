@@ -26,12 +26,14 @@ A dictionary with the values as integers to specify the style to override a syst
 
 Note: More specific class definitions override less-specific class definitions, regardless of theme ordering.
 
-| Class                             | Description                                          |
-|:--------------------------------- |:-----------------------------------------------------|
-| UIView                            | Everything. May be easily overridden though.         | 
-| Global                            | An alias for UIView.                                 |
-| PUPhotosSectionHeaderView         | The header views in the photos app.                  |
-| _UIDimmingKnockoutBackdropView    | Alert Views.                                         |
+| Class                               | Description                                          |
+|:----------------------------------- |:-----------------------------------------------------|
+| UIView                              | Everything. May be easily overridden though.         | 
+| Global                              | An alias for UIView.                                 |
+| PUPhotosSectionHeaderView           | The header views in the photos app.                  |
+| _UIDimmingKnockoutBackdropView      | Alert Views.                                         |
+| SBControlCenterContentContainerView | Control Center                                       |
+| SBBulletinWindow                    | Notification Center                                  |
 
 # Blur Styles
 
