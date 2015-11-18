@@ -33,9 +33,9 @@ Play - SystemMediaControl-Play@2x.png - /Bundles/com.apple.MediaPlayerUI
 Next - SystemMediaControl-Forward@2x.png - /Bundles/com.apple.MediaPlayerUI
 
 ## Other
-Brightness Up - _____ - _____
+Brightness Up - ControlCenterGlyphMoreBright@2x.png - /Bundles/com.apple.springboard
 
-Brightness Down - _____ - _____
+Brightness Down - ControlCenterGlyphLessBright@2x.png - /Bundles/com.apple.springboard
 
 Volume Up - _____ - _____
 
