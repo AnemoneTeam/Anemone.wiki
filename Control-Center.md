@@ -14,9 +14,9 @@ Do Not Disturb - ControlCenterGlyphMoon@2x.png - /Bundles/com.apple.springboard
 
 Rotation Lock - ControlCenterGlyphOrientationLocked@2x.png - /Bundles/com.apple.springboard
 
-Flashlight On - _____ - _____
+Flashlight On - ControlCenterGlyphFlashlightOn@2x.png - /Bundles/com.apple.springboard
 
-Flashlight Off - _____ - _____
+Flashlight Off - ControlCenterGlyphFlashlight@2x.png - /Bundles/com.apple.springboard
 
 ## App Shortcuts
 Clock - ControlCenterGlyphClock@2x.png - /Bundles/com.apple.springboard
