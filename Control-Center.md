@@ -43,6 +43,6 @@ Volume Down - _____ - _____
 
 AirDrop - _____ - _____
 
-AirPlay - _____ - _____
+AirPlay - ControlCenterGlyphAirPlay@2x.png - /Bundles/com.apple.springboard
 
 Sliders - ControlCenterSliderThumb@2x.png - /Bundles/com.apple.SpringBoardUIFramework
