@@ -5,10 +5,10 @@
 ## App Icons
 
 ### These are the apps that got new names for their png files
-* Camera         (com.apple.camera)        AppIcon60x60@2x.png, AppIcon60x60@3x.png
-* App Store      (com.apple.AppStore)      AppIcon60x60@2x.png, AppIcon60x60@3x.png
-* Mail           (com.apple.mobilemail)    AppIcon60x60@2x.png, AppIcon60x60@3x.png
-* Safari         (com.apple.mobilesafari)  AppIcon60x60@2x.png, AppIcon60x60@3x.png
+* Camera         (com.apple.camera)        AppIcon60x60@2x.png, AppIcon60x60@3x.png, AppIcon29x29@2x.png, AppIcon29x29@3x.png, AppIcon40x40@2x.png, AppIcon40x40@3x.png
+* App Store      (com.apple.AppStore)      AppIcon60x60@2x.png, AppIcon60x60@3x.png, AppIcon29x29@2x.png, AppIcon29x29@3x.png, AppIcon40x40@2x.png, AppIcon40x40@3x.png
+* Mail           (com.apple.mobilemail)    AppIcon60x60@2x.png, AppIcon60x60@3x.png, AppIcon29x29@2x.png, AppIcon29x29@3x.png, AppIcon40x40@2x.png, AppIcon40x40@3x.png
+* Safari         (com.apple.mobilesafari)  AppIcon60x60@2x.png, AppIcon60x60@3x.png, AppIcon29x29@2x.png, AppIcon29x29@3x.png, AppIcon40x40@2x.png, AppIcon40x40@3x.png
 * iTunes Store   (com.apple.MobileStore)   iTunesStore-120.png, iTunesStore-180.png
 * Notes          (com.apple.mobilenotes)   AppIcon29x29@3x.png
 * Reminders      (com.apple.reminders)     settingsIcon@3x.png
