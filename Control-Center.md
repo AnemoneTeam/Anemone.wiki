@@ -41,6 +41,8 @@ Volume Up - volume-maximum-value-image@2x.png - /Bundles/com.apple.MediaPlayerUI
 
 Volume Down - volume-minimum-value-image@2x.png - /Bundles/com.apple.MediaPlayerUI
 
+Volume Slider - volume-slider-thumb-view@2x.png - /Bundles/com.apple.MediaPlayerUI
+
 AirDrop - AirDrop-ControlCenter@2x.png - Bundles/com.apple.Sharing
 
 AirPlay - ControlCenterGlyphAirPlay@2x.png - /Bundles/com.apple.springboard
