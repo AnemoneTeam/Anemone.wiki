@@ -37,6 +37,10 @@ Brightness Up - ControlCenterGlyphMoreBright@2x.png - /Bundles/com.apple.springb
 
 Brightness Down - ControlCenterGlyphLessBright@2x.png - /Bundles/com.apple.springboard
 
+Brightness Slider - ControlCenterSliderThumb@2x.png - /Bundles/com.apple.SpringBoardUIFramework
+
+Slider Track _ ControlCenterSliderTrack@2x.png - /Bundles/com.apple.SpringBoardUIFramework
+
 Volume Up - volume-maximum-value-image@2x.png - /Bundles/com.apple.MediaPlayerUI
 
 Volume Down - volume-minimum-value-image@2x.png - /Bundles/com.apple.MediaPlayerUI
