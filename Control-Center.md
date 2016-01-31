@@ -37,11 +37,11 @@ Brightness Up - ControlCenterGlyphMoreBright@2x.png - /Bundles/com.apple.springb
 
 Brightness Down - ControlCenterGlyphLessBright@2x.png - /Bundles/com.apple.springboard
 
-Volume Up - _____ - _____
+Volume Up - volume-maximum-value-image@2x.png - /Bundles/com.apple.MediaPlayerUI
 
-Volume Down - _____ - _____
+Volume Down - volume-minimum-value-image@2x.png - /Bundles/com.apple.MediaPlayerUI
 
-AirDrop - _____ - _____
+AirDrop - AirDrop-ControlCenter@2x.png - Bundles/com.apple.Sharing
 
 AirPlay - ControlCenterGlyphAirPlay@2x.png - /Bundles/com.apple.springboard
 
