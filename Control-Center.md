@@ -14,11 +14,11 @@ Do Not Disturb - ControlCenterGlyphMoon@2x.png - /Bundles/com.apple.springboard
 
 Rotation Lock - ControlCenterGlyphOrientationLocked@2x.png - /Bundles/com.apple.springboard
 
-## App Shortcuts
 Flashlight On - ControlCenterGlyphFlashlightOn@2x.png - /Bundles/com.apple.springboard
 
 Flashlight Off - ControlCenterGlyphFlashlight@2x.png - /Bundles/com.apple.springboard
 
+## App Shortcuts
 Clock - ControlCenterGlyphClock@2x.png - /Bundles/com.apple.springboard
 
 Calculator - ControlCenterGlyphCalculator@2x.png - /Bundles/com.apple.springboard
