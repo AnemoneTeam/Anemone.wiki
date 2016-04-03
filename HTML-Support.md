@@ -21,8 +21,54 @@ Note: Without the use of javascript to call Anemone, the wallpaper will only be 
 
 # Javascript API
 
-To be documented.
+Anemone provides API's via javascript using the "anemone" namespace. You can use this to access various functions not accessible otherwise through WebKit.
+
+## loadFile
+
+Usage: anemone.loadFile(fileName, callback);
+
+Anemone will load the file at fileName, and call the function in callback, passing a base64 encoded URL with the file data.
+
+**Example**
+
+imageLoadTest is the id of an <img> tag.
+
+```js
+anemone.loadFile("testImage", function(url){
+    document.getElementById("imageLoadTest").src=url;
+});
+```
 
 # Permissions Info.plist Options
 
-To be documented.
+All of these keys are under the "AnemoneHTML" dictionary entry in the plist.
+
+## FilesystemAllowReadOnly
+
+An array of paths to allow reading files from via Anemone's javascript API
+
+## FilesystemAllowReadWrite
+
+An array of paths to allow reading and writing files via Anemone's javascript API
+
+**Example**
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AnemoneHTML</key>
+	<dict>
+		<key>FilesystemAllowReadOnly</key>
+		<array>
+			<string>/var/mobile/</string>
+		</array>
+		<key>FilesystemAllowReadWrite</key>
+		<array>
+			<string>/var/mobile/Library/Preferences</string>
+		</array>
+	</dict>
+</dict>
+</plist>
+```
