@@ -34,7 +34,7 @@ Anemone will load the file at fileName, and call the function in callback, passi
 imageLoadTest is the id of an <img> tag.
 
 ```js
-anemone.loadFile("testImage", function(url){
+anemone.loadFile("/var/mobile/wallpaper26.jpg", function(url){
     document.getElementById("imageLoadTest").src=url;
 });
 ```
