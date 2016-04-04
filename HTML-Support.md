@@ -29,6 +29,15 @@ Usage: anemone.loadFile(fileName, callback);
 
 Anemone will load the file at fileName, and call the function in callback, passing a base64 encoded URL for the file data.
 
+**Example**
+
+imageLoadTest is the id of an &lt;img&gt; tag.
+
+```js
+anemone.loadFile("/var/mobile/wallpaper26.jpg", function(url){
+    document.getElementById("imageLoadTest").src=url;
+});
+```
 ## loadFileString
 
 Usage: anemone.loadFileString(fileName, callback);
@@ -37,10 +46,10 @@ Anemone will load the file at fileName, and call the function in callback, passi
 
 **Example**
 
-testSpan is the id of a <span> tag.
+testSpan is the id of a &lt;span&gt; tag.
 
 ```js
-anemone.loadFile("/var/mobile/test.txt", function(text){
+anemone.loadFileString("/var/mobile/test.txt", function(text){
     document.getElementById("testSpan").innerHTML=text;
 });
 ```
