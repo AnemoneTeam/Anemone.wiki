@@ -27,17 +27,29 @@ Anemone provides API's via javascript using the "anemone" namespace. You can use
 
 Usage: anemone.loadFile(fileName, callback);
 
-Anemone will load the file at fileName, and call the function in callback, passing a base64 encoded URL with the file data.
+Anemone will load the file at fileName, and call the function in callback, passing a base64 encoded URL for the file data.
+
+## loadFileString
+
+Usage: anemone.loadFileString(fileName, callback);
+
+Anemone will load the file at fileName, and call the function in callback, passing a string with the raw file data.
 
 **Example**
 
-imageLoadTest is the id of an <img> tag.
+testSpan is the id of a <span> tag.
 
 ```js
-anemone.loadFile("/var/mobile/wallpaper26.jpg", function(url){
-    document.getElementById("imageLoadTest").src=url;
+anemone.loadFile("/var/mobile/test.txt", function(text){
+    document.getElementById("testSpan").innerHTML=text;
 });
 ```
+
+## console.log
+
+Usage: anemone.console.log(text);
+
+Prints text to the syslog. Useful for debugging javascript.
 
 # Permissions Info.plist Options
 
