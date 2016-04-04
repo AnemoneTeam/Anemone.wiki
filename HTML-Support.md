@@ -60,6 +60,10 @@ Usage: anemone.console.log(text);
 
 Prints text to the syslog. Useful for debugging javascript.
 
+**Output Example**
+
+4/4/16, 11:09:51 AM SpringBoard[83097]: AnemoneHTML Console: Anemone Test
+
 # Permissions Info.plist Options
 
 All of these keys are under the "AnemoneHTML" dictionary entry in the plist.
