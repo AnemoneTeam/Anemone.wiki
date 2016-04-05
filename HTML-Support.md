@@ -54,6 +54,22 @@ anemone.loadFileString("/var/mobile/test.txt", function(text){
 });
 ```
 
+## loadURLString
+
+Usage: anemone.loadURLString(url, callback);
+
+Anemone will load the url using a GET request, and call the function in callback, passing a string with the raw data loaded from the URL.
+
+**Example**
+
+testDiv is the id of a &lt;div&gt; tag.
+
+```js
+anemone.loadURLString("https://coolstar.moe/", function(html){
+    document.getElementById("testDiv").innerHTML=html;
+});
+```
+
 ## console.log
 
 Usage: anemone.console.log(text);
