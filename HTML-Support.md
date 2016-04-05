@@ -60,6 +60,8 @@ Usage: anemone.loadURLString(url, callback);
 
 Anemone will load the url using a GET request, and call the function in callback, passing a string with the raw data loaded from the URL.
 
+You can use this to load http or https URL's although **we highly recommend using https**.
+
 **Example**
 
 testDiv is the id of a &lt;div&gt; tag.
