@@ -6,6 +6,8 @@ Anemone supports theming badges on the home screen.
 
 In the SpringBoard bundle (com.apple.springboard), Anemone checks for SBBadgeBG(@2x/@3x).png. If found, Anemone will load that image as the badge background instead of letting iOS render it as a solid red color. 
 
+Image sizes are 29x31 (non-retina) and 58x62 (retina). See the ModernBadges theme for an example.
+
 ## iOS 5 & 6
 
 SpringBoard loads badges from SBBadgeBG(@2x/@3x).png. Simply add this image to your theme to theme badges.
