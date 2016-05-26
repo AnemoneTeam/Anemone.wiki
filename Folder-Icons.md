@@ -48,3 +48,7 @@ ANEMFolderIconBG-FolderName@2x~ipad.png
 Replace FolderName with the name of your folder.
 
 **Note: Using individual folder icons requires also having an icon set for the global folder icons.**
+
+## Icon Grid customization
+
+FolderGridImageAlpha (double). A value between 0 and 1 for the opacity of the icon grid inside the folder icons.
