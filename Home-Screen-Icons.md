@@ -9,3 +9,5 @@ Simply place the icon at `IconBundles/<app bundle id>-large.png`. Anemone will a
 Settings: IconBundles/com.apple.preferences-large.png
 Safari: IconBundles/com.apple.mobilesafari-large.png
 Photos: IconBundles/com.apple.mobileslideshow-large.png
+
+You can search for many bundleid's to use with IconBundles on this website: http://dylanduff.github.io/Bundler/
