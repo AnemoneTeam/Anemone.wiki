@@ -52,3 +52,17 @@ Replace FolderName with the name of your folder.
 ## Icon Grid customization
 
 FolderGridImageAlpha (double). A value between 0 and 1 for the opacity of the icon grid inside the folder icons.
+
+## Folder Background
+
+Anemone can customize the folder background image. Simply place the following images in the com.apple.springboard bundle:
+
+ANEMFolderBackground.png
+
+ANEMFolderBackground@2x.png
+
+ANEMFolderBackground@3x.png
+
+ANEMFolderBackground~ipad.png
+
+ANEMFolderBackground@2x~ipad.png
