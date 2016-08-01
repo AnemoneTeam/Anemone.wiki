@@ -1,4 +1,4 @@
-# Anemone supports customizing the page dots on the home screen
+Anemone supports customizing the page dots on the home screen
 
 Page dot images are loaded in an "ANEMPageDots" folder in the theme
 
