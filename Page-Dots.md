@@ -20,4 +20,4 @@ Spotlight: Spotlight_Pages.png
 
 (Image sizes are reported as points, or non-retina sizes)
 
-By default iOS uses 8pt x 8pt images for the page dots. However, for many this may seem inadequate, so Anemone supports larger sizes. Anemone works for image size up to 37pt x 37pt.
+By default iOS uses 8pt x 8pt images for the page dots. However, for many this may seem inadequate, so Anemone supports larger sizes. Anemone works for image sizes up to 37pt x 37pt.
