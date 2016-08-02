@@ -6,14 +6,16 @@ Simply place the icon at `IconBundles/<app bundle id/extension id>-large.png`. A
 
 **Examples:**
 
-Duplicate (Photos): PUActivityTypeDuplicate
-Slideshow (Photos): com.apple.Photos.activity.SlideShow
-Hide (Photos): PUActivityTypeHide
-Assign to Contact: com.apple.UIKit.activity.AssignToContact
-Use as Wallpaper (Photos): PLActivityTypeUseAsWallpaper
-iCloud Photo Sharing: PLActivityTypeAlbumStream
-Add to Notes: com.apple.mobilenotes.SharingExtension
-Twitter: com.apple.UIKit.activity.PostToTwitter
-Facebook: com.apple.UIKit.activity.PostToFacebook
-Copy: com.apple.UIKit.activity.CopyToPasteboard
-AirPlay (Photos): com.apple.Photos.actvity.AirPlay
+* Twitter: com.apple.UIKit.activity.PostToTwitter
+* Facebook: com.apple.UIKit.activity.PostToFacebook
+
+* Add to Notes: com.apple.mobilenotes.SharingExtension
+* Copy: com.apple.UIKit.activity.CopyToPasteboard
+* Assign to Contact: com.apple.UIKit.activity.AssignToContact
+
+* Duplicate (Photos): PUActivityTypeDuplicate
+* Slideshow (Photos): com.apple.Photos.activity.SlideShow
+* Hide (Photos): PUActivityTypeHide
+* Use as Wallpaper (Photos): PLActivityTypeUseAsWallpaper
+* iCloud Photo Sharing: PLActivityTypeAlbumStream
+* AirPlay (Photos): com.apple.Photos.actvity.AirPlay
