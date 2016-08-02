@@ -12,6 +12,8 @@ Simply place the icon at `IconBundles/<app bundle id or extension id>-large.png`
 * Add to Notes: com.apple.mobilenotes.SharingExtension
 * Copy: com.apple.UIKit.activity.CopyToPasteboard
 * Assign to Contact: com.apple.UIKit.activity.AssignToContact
+* Print: com.apple.UIKit.activity.Print
+* More: com.apple.UIKit.activity.UserDefaults
 
 * Duplicate (Photos): PUActivityTypeDuplicate
 * Slideshow (Photos): com.apple.Photos.activity.SlideShow
