@@ -8,7 +8,7 @@ Simply place the icon at `IconBundles/<app bundle id or extension id>-large.png`
 
 * Twitter: com.apple.UIKit.activity.PostToTwitter
 * Facebook: com.apple.UIKit.activity.PostToFacebook
-
+* Flickr: com.apple.UIKit.activity.PostToFlickr
 * Add to Notes: com.apple.mobilenotes.SharingExtension
 * Copy: com.apple.UIKit.activity.CopyToPasteboard
 * Assign to Contact: com.apple.UIKit.activity.AssignToContact
