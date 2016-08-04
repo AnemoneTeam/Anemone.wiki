@@ -26,3 +26,4 @@ Simply place the icon at `IconBundles/<app bundle id or extension id>-large.png`
 * Add to Home Screen (Safari): com.apple.mobilesafari.activity.addToHomeScreen
 * Find on Page (Safari): com.apple.mobilesafari.activity.findOnPage
 * Request Desktop (Safari): com.apple.mobilesafari.activity.requestDesktopSite
+* Add to Shared Links (Safari): com.apple.mobilesafari.activity.addToSharedLinks
