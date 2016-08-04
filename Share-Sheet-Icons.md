@@ -15,6 +15,7 @@ Simply place the icon at `IconBundles/<app bundle id or extension id>-large.png`
 * Print: com.apple.UIKit.activity.Print
 * More: com.apple.UIKit.activity.UserDefaults
 * Add To Reading List: com.apple.UIKit.activity.AddToReadingList
+* Save Image/Save Multiple: com.apple.UIKit.activity.SaveToCameraRoll
 * Duplicate (Photos): PUActivityTypeDuplicate
 * Slideshow (Photos): com.apple.Photos.activity.SlideShow
 * Hide (Photos): PUActivityTypeHide
