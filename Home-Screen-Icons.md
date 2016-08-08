@@ -12,4 +12,4 @@ Safari: IconBundles/com.apple.mobilesafari-large.png
 
 Photos: IconBundles/com.apple.mobileslideshow-large.png
 
-You can search for many bundleid's to use with IconBundles on this website: http://dylanduff.github.io/Bundler/
+You can search for Bundle Id's to use with IconBundles on this website: http://dylanduff.github.io/Bundler/
