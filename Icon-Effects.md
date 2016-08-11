@@ -18,6 +18,8 @@ iPad (non-retina) (76x76): iPadOverlay.png
 
 iPad (retina) (152x152): iPadOverlay@2x.png
 
+iPad (Pro) (167x167): iPadProOverlay@2x.png
+
 # Underlays
 
 Anemone applies the following underlays underneath icons **outside of** SpringBoard.
@@ -34,6 +36,8 @@ iPad (non-retina) (76x76): iPadUnderlay.png
 
 iPad (retina) (152x152): iPadUnderlay@2x.png
 
+iPad (Pro) (167x167): iPadProUnderlay@2x.png
+
 The following underlays apply underneath icons **inside** SpringBoard.
 
 File names and sizes:
@@ -47,6 +51,9 @@ iPhone 6+ (180x180): iPhoneUnderlaySpringBoard@3x.png
 iPad (non-retina) (76x76): iPadUnderlaySpringBoard.png
 
 iPad (retina) (152x152): iPadUnderlaySpringBoard@2x.png
+
+iPad (Pro) (167x167): iPadProUnderlaySpringBoard@2x.png
+
 # Shadows
 
 Anemone applies shadows underneath icons **in** SpringBoard.
@@ -62,3 +69,5 @@ iPhone 6+ (at least 180x180): iPhoneShadow@3x.png
 iPad (non-retina) (at least 76x76): iPadShadow.png
 
 iPad (retina) (at least 152x152): iPadShadow@2x.png
+
+iPad (Pro) (at least 167x167): iPadProShadow@2x.png
