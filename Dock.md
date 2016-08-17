@@ -26,9 +26,12 @@ This boolean controls whether the dock icons bounce when they're tapped and befo
 
 Note: Some people may find this effect cool while others might think it's rather annoying.
 
-## Running Indicators
+### Running Indicators
 
 Anemone supports showing running indicators in the dock. Simply place an image named SBDockRunningIndicator.png in the com.apple.springboard bundle.
+
+### Darken Wallpaper
+Anemone can darken the wallpaper under the dock. Simply place an image named CSDockBGOverlay.png in the com.apple.springboard bundle.
 
 ## Modern Mode
 
