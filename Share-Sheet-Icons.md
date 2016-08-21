@@ -6,6 +6,9 @@ Simply place the icon at `IconBundles/<app bundle id or extension id>-large.png`
 
 **Examples:**
 
+* Messages: com.apple.UIKit.activity.Message or com.apple.mobilesms
+* Mail: com.apple.UIKit.activity.Mail or com.apple.mobilemail
+* Notes: com.apple.mobilenotes.SharingExtension or com.apple.mobilenotes
 * Twitter: com.apple.UIKit.activity.PostToTwitter
 * Facebook: com.apple.UIKit.activity.PostToFacebook
 * Flickr: com.apple.UIKit.activity.PostToFlickr
