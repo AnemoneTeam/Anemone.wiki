@@ -42,4 +42,4 @@ Simply place the icon at `IconBundles/<app bundle id or extension id>-large.png`
 * Copy Tweet: PTHTweetbotCopyTweetUIActivity 
 * Open in Safari: PTHTweetbotOpenInBrowserUIActivity
 * Copy Link: PTHTweetbotCopyLinkUIActivity
-* (Currently Unknown): PTHTweetbotBookmarkerUIActivity
+* Save for later: PTHTweetbotBookmarkerUIActivity
