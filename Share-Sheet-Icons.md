@@ -33,3 +33,13 @@ Simply place the icon at `IconBundles/<app bundle id or extension id>-large.png`
 * Add to Shared Links (Safari): com.apple.mobilesafari.activity.addToSharedLinks
 * Gift (App Store): SKUIActivityTypeGift
 * Add to Wish List (App Store): SKUIActivityTypeWishlist
+
+
+### 3rd Party Apps List:
+
+#### Tweetbot (Requires Anemone 1.1-403 or higher)
+
+* Copy Tweet: PTHTweetbotCopyTweetUIActivity 
+* Open in Safari: PTHTweetbotOpenInBrowserUIActivity
+* Copy Link: PTHTweetbotCopyLinkUIActivity
+* (Currently Unknown): PTHTweetbotBookmarkerUIActivity
