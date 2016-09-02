@@ -1,12 +1,10 @@
 Anemone supports theming the dock on the Home Screen.
 
-# iOS 7 & 8
-
-ClassicDock is now built into Anemone and its settings are controllable via themes using the following keys in the theme's Info.plist.
+ClassicDock is built into Anemone and its settings are controllable via themes using the following keys in the theme's Info.plist.
 
 ### DockMode
 
-This integer controls whether the dock is running in classic or modern mode. If it's set to 0, the dock runs in Classic Mode. If set to 1, the dock runs in Modern Mode. (Default: 1)
+This integer controls whether the dock is running in classic or modern mode. If it's set to 0, the dock runs in [Classic Mode](https://github.com/AnemoneTeam/Anemone/wiki/Dock#classic-mode). If set to 1, the dock runs in [Modern Mode](https://github.com/AnemoneTeam/Anemone/wiki/Dock#modern-mode). (Default: 1)
 
 ### DockReflections
 
@@ -35,7 +33,7 @@ Anemone can darken the wallpaper under the dock. Simply place an image named CSD
 
 ## Modern Mode
 
-Modern Mode works by applying a mask on the stock iOS 7 & 8 dock, and optionally allows applying an image on top of the dock's background. All file names are in SpringBoard's bundle.
+Modern Mode works by applying a mask on the stock dock, and optionally allows applying an image on top of the dock's background. All file names are in SpringBoard's bundle.
 
 ### Dock Mask
 
