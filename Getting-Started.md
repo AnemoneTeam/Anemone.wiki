@@ -1,0 +1,1 @@
+A guide is available for how to get started with making Anemone themes: http://iostheming.shufflemusic.de/
