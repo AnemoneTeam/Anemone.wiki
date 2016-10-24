@@ -22,6 +22,7 @@ Anemone by nature is designed to be modular and supports 3rd party extensions.
 
 Public Header:
 
+```objc
 	@interface ANEMSettingsManager : NSObject {
 		NSArray *_themeSettings;
 	}
@@ -29,6 +30,7 @@ Public Header:
 	- (NSArray *)themeSettings;
 	- (NSString *)themesDir;
 	@end
+```
 
 ANEMSettingsManager is a singleton class in AnemoneCore which provides basic settings management.
 
