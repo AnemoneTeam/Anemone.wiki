@@ -37,7 +37,7 @@ Simply place the icon at `IconBundles/<app bundle id or extension id>-large.png`
 
 ### 3rd Party Apps List:
 
-#### Tweetbot (Requires Anemone 1.1-403 or higher)
+#### Tweetbot
 
 * Copy Tweet: PTHTweetbotCopyTweetUIActivity 
 * Open in Safari: PTHTweetbotOpenInBrowserUIActivity
