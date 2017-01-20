@@ -5,6 +5,7 @@
 Anemone will soon support switching themes without a respring. Anemone extensions and 3rd party tweaks may request Anemone to notify them when the theme is changing so they may reload images or other settings from the themes as needed.
 
 Currently supported assets for no-respring theme switch:
+
 1. Home Screen Icons
 2. Icon Masks
 3. Docks
