@@ -29,6 +29,8 @@ Public Header:
 	+ (instancetype)sharedManager;
 	- (NSArray *)themeSettings;
 	- (NSString *)themesDir;
+	- (void)forceReloadNow;
+	- (void)addEventHandler:(NSObject<AnemoneEventHandler> *)handler;
 	@end
 ```
 
@@ -39,3 +41,10 @@ Specifies the directory to search for themes.
 
 #### -(NSArray *)themeSettings
 Retrieve an ordered list of enabled themes to search from.
+
+#### - (void)forceReloadNow
+Force Anemone to immediately reload all theme settings and image caches in the current process's (usually SpringBoard's) memory.
+**Note: This method does not clear Optitheme cache. To clear Optitheme cache, run "recache --no-respring".**
+
+#### - (void)addEventHandler:(NSObject<AnemoneEventHandler> *)handler
+Add an event handler to handle events such as No [No Respring Theme Switch](https://github.com/AnemoneTeam/Anemone/wiki/No-Respring-Theme-Switch)
