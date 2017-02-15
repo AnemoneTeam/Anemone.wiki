@@ -57,8 +57,6 @@ Note: More specific class definitions override less-specific class definitions, 
 
 ## Status Bar Items
 
-**Note: individual Status Bar Items are only themeable in 2.1.1-15 and higher due to a bug in previous versions**
-
 To theme status bar items: look for items here that end in "ItemView" and begin with "UIStatusBar": 
 https://github.com/nst/iOS-Runtime-Headers/tree/master/Frameworks/UIKit.framework
 
@@ -142,7 +140,6 @@ Another example which also uses Override Colors is available here:
 ```
 
 Another example which tints status bar item colors is available here:
-**Note: individual Status Bar Items are only themeable in 2.1.1-15 and higher due to a bug in previous versions**
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
