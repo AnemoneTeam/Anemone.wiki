@@ -55,6 +55,16 @@ Note: More specific class definitions override less-specific class definitions, 
 | UIButton                          | Buttons                                              |
 | UITextField                       | Text Fields                                          |
 
+## Status Bar Items
+
+**Note: individual Status Bar Items are only themeable in 2.1.1-15 and higher due to a bug in previous versions**
+
+To theme status bar items: look for items here that end in "ItemView" and begin with "UIStatusBar": 
+https://github.com/nst/iOS-Runtime-Headers/tree/master/Frameworks/UIKit.framework
+
+(example: UIStatusBarHomeItemView.h). For the key to use for Anemone, remove ".h" from the end and use that as your key.
+(e.g. UIStatusBarHomeItemView)
+
 # Example
 
 An example plist for changing the tint colors is available here:
@@ -127,6 +137,50 @@ Another example which also uses Override Colors is available here:
 		<key>policy</key>
 		<string>whitelist</string>
 	</dict>
+</dict>
+</plist>
+```
+
+Another example which tints status bar item colors is available here:
+**Note: individual Status Bar Items are only themeable in 2.1.1-15 and higher due to a bug in previous versions**
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist SYSTEM "file://localhost/System/Library/DTDs/PropertyList.dtd">
+<plist version="1.0">
+<dict>
+    <key>TintFilter</key>
+    <dict>
+        <key>policy</key>
+        <string>blacklist</string>
+        <key>BundleIdentifiers</key>
+        <array />
+    </dict>
+    <key>TintColors</key>
+    <dict>
+        <key>UIStatusBar</key>
+        <string>green</string>
+        <key>UIStatusBarSignalStrengthItemView</key>
+        <string>gray</string>
+        <key>UIStatusBarServiceItemView</key>
+        <string>gray</string>
+        <key>UIStatusBarItemView</key>
+        <string>green</string>
+        <key>UIStatusBarAirplaneModeItemView</key>
+        <string>rgb(0,255,255)</string>
+        <key>UIStatusBarDataNetworkItemView</key>
+        <string>pink</string>
+        <key>UIStatusBarActivityItemView</key>
+        <string>red</string>
+        <key>UIStatusBarTimeItemView</key>
+        <string>orange</string>
+        <key>UIStatusBarBluetoothItemView</key>
+        <string>blue</string>
+        <key>UIStatusBarBatteryItemView</key>
+        <string>purple</string>
+        <key>UIStatusBarBatteryPercentItemView</key>
+        <string>purple</string>
+    </dict>
 </dict>
 </plist>
 ```
