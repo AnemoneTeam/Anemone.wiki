@@ -11,3 +11,10 @@
 ## UI Changes
 Control Center files move from com.apple.springboard -> com.apple.ControlCenter
 com.apple.AddressBookUI changes to com.apple.ContactsUI
+
+## Settings Icons
+New Icons:
+- Siri@2x.png/Siri@3x.png
+- News@2x.png/News@3x.png
+- TVApp@2x/TVApp@3x.png
+- VideoSubscriber@2x.png/VideoSubscriber@3x.png
