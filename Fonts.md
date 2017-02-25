@@ -4,4 +4,4 @@ Simply place the fonts at "ANEMFontsOverride" in the theme (some examples can be
 
 **Note: Anemone swaps the font using Mobile Substrate, not on disk, so fonts will not be swapped in safe mode or no-substrate mode.**
 
-Some fonts that can be used with Anemone can be found @ https://mwoolweaver.us/Anemone-Fonts
+Some fonts that can be used with Anemone can be found @ https://github.com/Anemone-Fonts/Example_Anemone_Font/
