@@ -65,4 +65,4 @@ The dock overlay is an image that's applied on top of the dock background. Anemo
 
 ## Classic Mode
 
-Classic Mode is deprecated. Although it is still present to maintain compatibility with older themes, we don't recommend using it. New and updated themes should use Modern Mode. Docks achievable via Classic Mode can be converted to Modern Mode with a blank mask and with the image used as an overlay.
+Classic Mode is deprecated. Although it is still present to maintain compatibility with older themes, we don't recommend using it. New and updated themes should use Modern Mode. Docks achievable via Classic Mode can be converted to Modern Mode with a blank mask and with the image used as an overlay. **Newer versions of Anemone do this conversion automatically to run Classic Mode docks under Modern Mode, as Classic Mode has been removed.**
