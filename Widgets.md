@@ -2,7 +2,7 @@ Widgets are a feature of iOS 8 - 10 that appear in Notification Center and on th
 
 Widget icons can be themed by the IconBundles method.
 
-Known widgets (iOS 10):
+**Known widgets (iOS 10):**
 
 Up Next: com.apple.UpNextWidget.extension
 
@@ -41,7 +41,7 @@ Find Friends: com.apple.mobileme.fmf1.TodayWidget
 Apple Music: com.apple.Music.RecentlyPlayedTodayExtension
 
 
-3rd Party Widgets:
+**3rd Party Widgets:**
 
 Nearby Traffic (Google Maps): com.google.Maps.NearbyTrafficTodayExtension
 
