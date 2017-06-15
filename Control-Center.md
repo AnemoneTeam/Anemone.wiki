@@ -2,6 +2,7 @@
 
 ### Themed Object - File Name - Location In .theme Folder
 Assume that @2x needs to be changed to @3x for iPhone 6+ and iPhone 6s Plus
+For iOS 10 replace /Bundles/com.apple.sprinboard with /Bundles/com.apple.ControlCenter
 
 ## Toggles
 Airplane Mode - ControlCenterGlyphAirplane@2x.png - /Bundles/com.apple.springboard
