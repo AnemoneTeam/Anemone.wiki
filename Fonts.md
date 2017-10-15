@@ -4,4 +4,4 @@ Simply place the fonts at "ANEMFontsOverride" in the theme (an example can be fo
 
 **Note: Anemone swaps the font using Mobile Substrate, not on disk, so fonts will not be swapped in safe mode, no-substrate mode or when not jailbroken.**
 
-Some fonts that can be used with Anemone can be found @ https://anemone-fonts.us
+Some fonts that can be used with Anemone can be found @ https://github.com/Anemone-Fonts/anemone-fonts
