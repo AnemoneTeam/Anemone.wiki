@@ -1,4 +1,4 @@
-# Upgrade your themes for iOS 10!
+# Upgrade your themes for iOS 11!
 
 ## App Icons
 
