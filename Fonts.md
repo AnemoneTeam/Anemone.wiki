@@ -1,4 +1,4 @@
-**Note: This feature has been removed as of version 2.1.8**
+### Note: This feature has been removed as of version 2.1.8
 
 Anemone can override fonts. To override fonts, use "Bytafont swap-mode" style fonts in the theme.
 
