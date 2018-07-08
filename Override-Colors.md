@@ -1,3 +1,5 @@
+# Note: This feature has been removed as of version 2.1.8
+
 Anemone supports overriding commonly used system colors, which allows theming many aspects of iOS 7 & 8. Just like tint colors, a special set of colors are system colors in iOS and used in many views on the system.
 
 Color Override settings, just like images, stack up as themes are enabled so you can feel free to include multiple sub-themes that have different color override settings and they'll add up.
