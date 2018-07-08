@@ -1,3 +1,5 @@
+# Note: This feature has been removed as of version 2.1.8
+
 Anemone supports overriding the styles of blurs, which allows theming many aspects of iOS 7 & 8. iOS uses a set of blur styles throughout the system.
 
 Blur settings, just like images, stack up as themes are enabled so you can feel free to include multiple sub-themes that have different blur settings and they'll add up.
