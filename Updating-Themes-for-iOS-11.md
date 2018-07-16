@@ -2,9 +2,11 @@
 
 ## App Icons
 
+- com.apple.DocumentsApp-large (Files)
+
 - org.coolstar.electra-large.png (Electra App)
-- org.coolstar.electra1131-large (Electra 11.3.1 VFS App)
-- org.coolstar.electra1131-mp-large (Electra 11.3.1 MPTCP App)
+- org.coolstar.electra1131-large.png (Electra 11.3.1 VFS App)
+- org.coolstar.electra1131-mp-large.png (Electra 11.3.1 MPTCP App)
 
 ## UI Changes
 Some Settings files move from com.apple.Preferences -> com.apple.preferences-ui-framework
