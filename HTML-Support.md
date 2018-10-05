@@ -1,8 +1,4 @@
-**Note: This feature is currently in development and is only available in the builds on the fast ring repo.**
-
-**Note: This feature is in development and subject to change.**
-
-**Note: As of right now, this feature requires iOS 9 or higher, although it will be backported to iOS 8 in the near future.**
+**Note: This feature is no longer available as of version 2.1.8-2**
 
 # HTML Loader
 
