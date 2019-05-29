@@ -4,10 +4,6 @@ Anemone supports theming the dock on the Home Screen.
 
 ClassicDock is built into Anemone and its settings are controllable via themes using the following keys in the theme's Info.plist.
 
-### DockMode
-
-This integer controls whether the dock is running in classic or modern mode. If it's set to 0, the dock runs in [Classic Mode](https://github.com/AnemoneTeam/Anemone/wiki/Dock#classic-mode). If set to 1, the dock runs in [Modern Mode](https://github.com/AnemoneTeam/Anemone/wiki/Dock#modern-mode). (Default: 1)
-
 ### DockReflections
 
 This boolean controls whether the dock shows icon reflections underneath it. If set to true, icon reflections will be displayed. (Default: false)
@@ -19,19 +15,6 @@ Requires DockReflections to be enabled. This boolean controls whether a gaussian
 ### DockReflectionOffset
 
 This float adjusts the vertical position of the reflections. Can be combined with SBDockReflectionHeight.png to adjust the reflection's size and position.
-
-### DockBounceIconOnLaunch
-
-This boolean controls whether the dock icons bounce when they're tapped and before the app starts loading. (Default: false)
-
-Note: Some people may find this effect cool while others might think it's rather annoying.
-
-### Running Indicators
-
-Anemone supports showing running indicators in the dock. Simply place an image named SBDockRunningIndicator.png in the com.apple.springboard bundle.
-
-### Darken Wallpaper
-Anemone can darken the wallpaper under the dock. Simply place an image named CSDockBGOverlay.png in the com.apple.springboard bundle.
 
 ## Modern Mode
 
@@ -70,9 +53,3 @@ The dock overlay is an image that's applied on top of the dock background. Anemo
 * iPad 2 & iPad mini (1st gen) Landscape: ModernDockOverlay-Landscape~ipad.png (1024x124 px)
 * iPad 3 & higher Portrait (iOS 10 or lower): ModernDockOverlay@2x~ipad.png (1536x248 px)
 * iPad 3 & higher Landscape (iOS 10 or lower): ModernDockOverlay-Landscape@2x~ipad.png (2048x248 px)
-
-## Classic Mode
-
-**Classic Mode is not available on Anemone 3**
-
-Classic Mode is deprecated. Although it is still present to maintain compatibility with older themes, we don't recommend using it. New and updated themes should use Modern Mode. Docks achievable via Classic Mode can be converted to Modern Mode with a blank mask and with the image used as an overlay. **Newer versions of Anemone do this conversion automatically to run Classic Mode docks under Modern Mode, as Classic Mode has been removed.**
