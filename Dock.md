@@ -16,6 +16,10 @@ Requires DockReflections to be enabled. This boolean controls whether a gaussian
 
 This float adjusts the vertical position of the reflections. Can be combined with SBDockReflectionHeight.png to adjust the reflection's size and position.
 
+### FloatyDockBackgroundRadius
+
+This float adjusts the corner radius of the dock on iPhone X/Xr/Xs Max devices
+
 ## Modern Mode
 
 Modern Mode works by applying a mask on the stock dock, and optionally allows applying an image on top of the dock's background. All file names are in SpringBoard's bundle.
