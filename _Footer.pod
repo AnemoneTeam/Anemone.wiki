@@ -1,0 +1,10 @@
+	@interface ANEMSettingsManager : NSObject {
+		NSArray *_themeSettings;
+	}
+	+ (instancetype)sharedManager;
+	- (NSArray *)themeSettings;
+	- (NSString *)themesDir;
+	- (void)forceReloadNow;
+	- (void)addEventHandler:(NSObject<AnemoneEventHandler> *)handler;
+	@end
+# 
